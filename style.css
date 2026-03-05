@@ -1,0 +1,214 @@
+:root{  
+  --bg-page: #0f0f13;
+  --text-main: #f1f1f5;
+  --color-primary: #7c3aed;   /* Purple */
+  --color-secondary: #2563eb; /* Blue */
+  --color-accent: #db2777;    /* Pink */
+  --color-lavender: #a78bfa;
+  --color-white: #ffffff;
+  
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace; 
+
+  --gradient-btn: linear-gradient(135deg, #7c3aed, #2563eb);
+  --gradient-divider: linear-gradient(90deg, #7c3aed, #2563eb);
+  --gradient-shine: linear-gradient(135deg, rgba(255, 255, 255, 0.15), transparent);
+
+  --bg-card: rgba(255, 255, 255, 0.04);
+  --border-card: rgba(255, 255, 255, 0.09);
+  --glow-card-inner: rgba(255, 255, 255, 0.08);
+  --bg-badge: rgba(124, 58, 237, 0.20);
+  --border-badge: rgba(124, 58, 237, 0.40);
+  --text-counter: rgba(255, 255, 255, 0.30);
+  --shadow-btn: rgba(124, 58, 237, 0.40);
+  --shadow-btn-hover: rgba(124, 58, 237, 0.50);
+  --color-ripple: rgba(255, 255, 255, 0.50);
+  --dot-inactive: rgba(255, 255, 255, 0.15);
+  --shadow-page: rgba(0, 0, 0, 0.50);
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  width: 100%;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, rgba(124, 58, 237, 0.1), transparent 40%),
+              radial-gradient(circle at 80% 80%, rgba(37, 99, 235, 0.15), transparent 40%),
+              var(--bg-page);
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+}
+
+@media (max-width:600px) {
+    body{
+        padding: 20px;
+    }
+    
+    .main-section{
+        width: 100%;
+        padding: 20px;
+    }
+    
+    .main-display h2{
+        font-size: 1.5rem;
+    }
+    
+    .main-display{
+        padding: 10px 5px !important;
+        line-height: 1.4;
+    }
+    
+    .header{
+        padding: 10px;
+    }
+    
+    .header p{
+        font-size: 15px;
+    }
+}
+
+.main-section{
+  background: var(--bg-card);
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  padding: 40px;
+  border: 2px solid var(--border-card);
+  flex-direction: column;
+  box-shadow: var(--shadow-page);
+  gap: 20px;
+  box-shadow: inset 0 0 20px 0 var(--glow-card-inner), 
+              0 20px 40px rgba(0,0,0,0.4);
+}
+
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  background-color: var(--color-primary);
+  border-radius: 15px;
+  border: 2px solid var(--border-card);
+  padding: 5px 10px;
+  text-align: center;
+  font-size: 20px;
+  font-family: var(--font-main);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.main-display{
+    text-align: center;
+    padding: 20px 30px;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    font-family: var(--font-mono);
+}
+
+.bottom-border{
+    background: var(--gradient-divider);
+    height: 3px;
+    width: 100%;
+}
+
+#quote-no-display{
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: var(--font-mono);
+    
+    span{
+        color: var(--color-primary);
+    }
+}
+
+#change-text{
+    padding: 15px 25px;
+    background: var(--gradient-btn);
+    border-radius: 10px;
+    font-weight: 600;
+    color: var(--text-main);
+    font-size: 15px;
+    outline: none;
+    border: 2px solid var(--border-card);
+    box-shadow: 0 10px 25px -5px var(--shadow-btn), 
+              0 8px 10px -6px var(--shadow-btn);
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+#change-text i{
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.spinning{
+    animation: rotation 0.5s ease forwards;
+}
+
+#change-text:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 30px -5px var(--shadow-btn-hover);
+}
+
+#change-text:active {
+    box-shadow: 0 20px 30px -5px var(--shadow-btn-hover);
+    transform: translateY(2px);
+}
+
+.selection{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-direction: row;
+     margin-top: 10px;
+        
+    span{
+        background-color: var(--color-primary);
+        border-radius: 50%;
+        width: 100%;
+        height: 8px;
+        width: 8px;
+    }
+}
+
+footer{
+    text-transform: uppercase;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.animate{
+    animation: fadein 0.5s ease forwards;
+}
+
+@keyframes fadein {
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(10px);
+    }
+}
+
+@keyframes rotation {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

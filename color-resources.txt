@@ -1,0 +1,115 @@
+================================================================
+        COLOR RESOURCES — TEXT CHANGER PROJECT
+================================================================
+
+----------------------------------------------------------------
+  SOLID COLORS
+----------------------------------------------------------------
+
+1. Page Background
+   HEX : #0f0f13
+   USED : body background
+
+2. Main Text
+   HEX : #f1f1f5
+   USED : #main-text color
+
+3. Purple (Primary)
+   HEX : #7c3aed
+   USED : blob-1, button gradient start, divider, active dot
+
+4. Blue (Secondary)
+   HEX : #2563eb
+   USED : blob-2, button gradient end, divider
+
+5. Pink (Accent)
+   HEX : #db2777
+   USED : blob-3 ambient glow
+
+6. Lavender
+   HEX : #a78bfa
+   USED : badge text, counter span, active dot
+
+7. White
+   HEX : #ffffff
+   USED : button text color
+
+----------------------------------------------------------------
+  GRADIENTS
+----------------------------------------------------------------
+
+1. Button Gradient
+   CSS  : linear-gradient(135deg, #7c3aed, #2563eb)
+   USED : .btn background
+
+2. Divider Gradient
+   CSS  : linear-gradient(90deg, #7c3aed, #2563eb)
+   USED : .divider background
+
+3. Button Shine Overlay
+   CSS  : linear-gradient(135deg, rgba(255,255,255,0.15), transparent)
+   USED : .btn::before hover shine
+
+----------------------------------------------------------------
+  TRANSPARENT & OVERLAY COLORS (RGBA)
+----------------------------------------------------------------
+
+1. Card Background
+   RGBA : rgba(255,255,255,0.04)
+   USED : .card background
+
+2. Card Border
+   RGBA : rgba(255,255,255,0.09)
+   USED : .card border
+
+3. Card Inner Glow
+   RGBA : rgba(255,255,255,0.08)
+   USED : .card inset box-shadow
+
+4. Badge Background
+   RGBA : rgba(124,58,237,0.20)
+   USED : .badge background
+
+5. Badge Border
+   RGBA : rgba(124,58,237,0.40)
+   USED : .badge border
+
+6. Counter Text
+   RGBA : rgba(255,255,255,0.30)
+   USED : .counter color
+
+7. Button Shadow
+   RGBA : rgba(124,58,237,0.40)
+   USED : .btn box-shadow
+
+8. Button Hover Shadow
+   RGBA : rgba(124,58,237,0.50)
+   USED : .btn:hover box-shadow
+
+9. Ripple
+   RGBA : rgba(255,255,255,0.50)
+   USED : .ripple background
+
+10. Inactive Dot
+    RGBA : rgba(255,255,255,0.15)
+    USED : .dot background
+
+11. Page Shadow
+    RGBA : rgba(0,0,0,0.50)
+    USED : .card box-shadow
+
+================================================================
+  SUMMARY — QUICK REFERENCE
+================================================================
+
+  #0f0f13   Page Background
+  #f1f1f5   Main Text
+  #7c3aed   Purple Primary
+  #2563eb   Blue Secondary
+  #db2777   Pink Accent
+  #a78bfa   Lavender
+  #ffffff   White
+
+================================================================
+  END OF FILE
+================================================================
